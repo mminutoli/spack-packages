@@ -108,6 +108,10 @@ class AbseilCpp(CMakePackage):
             self.define("ABSL_BUILD_TESTING", run_tests),
             self.define("ABSL_USE_EXTERNAL_GOOGLETEST", run_tests),
             self.define("ABSL_FIND_GOOGLETEST", run_tests),
+            self.define("ABSL_PROPAGATE_CXX_STD", True),
+            self.define("ABSL_ENABLE_INSTALL", True),
+            self.define("ABSL_USE_SYSTEM_INCLUDES", True),
+            self.define("CMAKE_POSITION_INDEPENDENT_CODE", True),
             self.define_from_variant("BUILD_SHARED_LIBS", "shared"),
             self.define_from_variant("CMAKE_CXX_STANDARD", "cxxstd"),
         ]
